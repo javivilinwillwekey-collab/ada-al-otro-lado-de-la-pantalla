@@ -1,0 +1,130 @@
+.finalCase{overflow:auto;overscroll-behavior:contain;color:#132239;background:radial-gradient(#9e897c30 .8px,transparent 1px) 0 0/6px 6px,#fff6e3;display:flex;flex-direction:column;align-items:center}
+.finalCase .paper{width:min(94%,92rem);padding:clamp(16px,3vh,42px) 0;margin:auto;display:flex;flex-direction:column;gap:clamp(12px,2.4vh,30px)}
+.finalCase h1{font-size:clamp(1.7rem,min(4.5vw,6.1vh),4.3rem);text-wrap:balance}
+.kicker{font-size:.81em;letter-spacing:.085em;text-transform:uppercase;align-self:start;background:#142238;color:var(--tone);padding:.5em .9em;transform:rotate(-1deg)}
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.55vw}
+.strip .panel,.cut{background:#fffcf4;border:3px solid #142238;box-shadow:4px 5px #142238;position:relative}
+.panelPic{position:relative;overflow:hidden;aspect-ratio:1.72}
+.panelPic .drawing{height:115%;bottom:auto}
+.panel>b{background:var(--tone);font-size:.86em;display:inline-block;margin:-1em 0 .1em 1em;position:relative;border:2px solid #142238;padding:.37em .65em;transform:rotate(-1.6deg)}
+.panel>p{font-size:clamp(17px,1.42vw,29px);line-height:1.33;margin:.54em .9em .95em;text-wrap:pretty}
+.finalCase .decide{margin-top:.4em;align-items:stretch}
+.finalCase .btn{border:2px solid #112438}
+.finalCase .btn:hover{background:#142238;color:#fff}
+.clippings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1em}
+.press .paper{width:min(91%,76rem);gap:clamp(12px,1.8vh,22px)}
+.press h1{font-size:clamp(1.7rem,min(3.35vw,5.25vh),3.7rem)}
+.press .lead,.panel p,.press .takeaway,.cut p{font-size:clamp(17px,1.33vw,28px);line-height:1.35}
+.press .lead{max-width:70em}
+.cut{padding:1em 1.15em;border-width:2px;box-shadow:3px 4px #142238}
+.cut>b{color:#325951;text-transform:uppercase;letter-spacing:.065em;font-size:.81em}
+.cut h2{margin:.32em 0 .4em;font-size:1.36em;font-family:Georgia,serif;letter-spacing:-.02em}
+.press .takeaway{margin-top:.34em;border-left:5px solid #196353;padding:.67em .95em;background:#d9f3e7}
+.press .helps{font-size:.95em}
+.special .paper{max-width:56rem}
+.special .cut p{margin-top:.7em}
+.mixer.puzzle{gap:.65em;padding:1.15em}
+.mixer.puzzle .do{font-size:1em;flex:none}
+.mixer.puzzle .track{font-size:.96em;padding:.6em .8em}
+.mixer.puzzle .studioHint{font-size:.94em}
+.badgePic{position:relative;width:100%;aspect-ratio:2.5;overflow:hidden;border-radius:.5em;flex:none}
+.badgePic .drawing{height:167%}
+.avmateo .drawing{transform:translate(1%,6%)}
+.avlara .drawing{transform:translate(12%,8%)}
+.aveva .drawing{transform:translate(-5%,6%)}
+.avpablo .drawing{transform:translate(6%,6%)}
+@media(min-width:950px) and (max-height:690px){.panelPic{aspect-ratio:2.14}.panelPic .drawing{height:143%}.panel p{font-size:16px}.strip{gap:.9rem}.panel>b{font-size:13px}}
+@media(max-width:760px),(max-aspect-ratio:4/5){
+ .strip,.clippings{grid-template-columns:1fr;gap:1em}
+ .finalCase .paper{width:min(92%,32rem)}
+ .panelPic{aspect-ratio:1.93}
+ .panelPic .drawing{height:129%}
+ .mixer.puzzle{padding:.75em}
+ .finalCase .btn{width:100%;justify-content:center}
+}
+@media(prefers-reduced-motion:no-preference){.panel{animation:adaText .45s both}.panel:nth-child(2){animation-delay:.2s}.panel:nth-child(3){animation-delay:.4s}}
+
+
+@media(min-width:950px){.triple{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.chatDay{display:flex;flex-direction:column;align-items:flex-start;gap:inherit;width:100%;flex:none}
+.chatDay+.chatDay{margin-top:.35em}
+.dateChip{align-self:center;color:#314e4b;line-height:1.3;background:#fffcf4;box-shadow:0 1px 2px #2233;border-radius:.65em;padding:.35em .9em;font-size:.81em;font-weight:650}
+.finalCase .btn:hover{color:white}
+
+/* La partida. Dos recibos de texto, sin enlace ni miniatura. */
+.receipt{display:grid;gap:.32em;padding:.95em 1em;color:#142d3e;background:#d3f6eb;border-radius:1em .2em 1em 1em;border-left:5px solid #53d9be;line-height:1.28}
+.receipt small{font-size:.84em;color:#285457;font-weight:650}
+.receipt strong{font-size:1.1em}
+.press .barrera strong{display:block;color:#114f4b;font-size:1.09em}
+.press .barrera p{margin-top:.34em}
+.press .barrera p+p{border-top:1px solid #94bfbc;padding-top:.45em}
+.speechbox.alTelefono:before{display:none}
+@media(orientation:landscape){
+ .panorama .shot .drawing.clubScene{top:64%;translate:-50% -64%}
+}
+/* El borde, el retrato y el nombre pertenecen a quien toma las decisiones. */
+.piloto .brand.identidad{display:flex;gap:.55em;white-space:nowrap;letter-spacing:0}
+.identidad .face{width:2.1rem;height:2.1rem;border:2px solid currentColor;color:var(--tone)}
+.identidad .drawing{transform:translate(5%,8%)}
+.case[data-pov]{border:4px solid var(--turn)}
+.case[data-pov] .slate span{background:var(--turn)}
+.case[data-pov] .speechbox b{color:#492e33}
+.case[data-pov] .mine{background:color-mix(in srgb,var(--turn) 46%,white)}
+.case[data-pov] .mine .sender{color:#123153}
+.case[data-pov="Pablo"] .phoneTop{background:#23477d}
+.case[data-pov="Dani"] .phoneTop{background:#82382f}
+.case[data-pov="Mateo"] .phoneTop{background:#6e4419}
+.oneView{display:block;color:#164b4b;font-size:.95em;margin-bottom:.3em}
+.once,.sealed{border-left:4px solid #218078}
+.mixer .echo{font-size:1.04em;color:#e5f5ff}
+@media (prefers-reduced-motion:no-preference){
+ .relevo .slate,.relevo+.casefoot b{animation:relevo .65s ease-out}
+ .relevo .cinema{animation:entrada .5s ease-out}
+}
+@keyframes relevo{from{transform:translateX(-1em);opacity:.2}}
+@keyframes entrada{from{opacity:.55;transform:translateX(-1%)}}
+@media(max-width:850px),(max-height:510px){
+ .identidad .face{width:1.55rem;height:1.55rem}
+ .case[data-pov]{border-width:3px}
+ .reading .brand.identidad{font-size:.84rem}
+}
+@media(max-height:500px) and (orientation:landscape) and (max-width:670px){
+ .reading .brand.identidad .face{display:none}
+ .reading .brand.identidad{font-size:.75rem}
+ .reading.piloto header nav{width:auto}
+}
+.case[data-still="semana1"].panorama .linebox{max-width:min(100%,36em)}
+@media(orientation:landscape){
+ .case[data-still="semana1"].panorama .shot{background:#131c34}
+ .case[data-still="semana1"].panorama .shot .drawing{width:150cqh;left:0;translate:none}
+ .case[data-still="semana1"].panorama .shot:after{background:linear-gradient(90deg,transparent 90cqh,#131c34 150cqh)}
+ .case[data-still="semana1"].panorama .linebox{align-self:flex-end;max-width:49%;margin-block:auto}
+ .case[data-still="semana1"].panorama .speechbox:before{left:-.57em;top:31%;border-width:0 0 3px 3px}
+ .case[data-still="semana1"].panorama .speechbox{font-size:clamp(16px,min(1.9vw,3.3vh),32px)}
+}
+@media(min-aspect-ratio:11/5){
+ .case[data-still="semana1"].panorama .shot .drawing{left:8%}
+}
+
+/* Ambas orientadoras y el estudiante deben caber también en retrato. */
+.case[data-still^="orienta"].panorama .shot{background:#111c2c}
+.case[data-still^="orienta"].panorama .shot .drawing{width:100cqw;height:auto;aspect-ratio:1.5;top:0}
+.case[data-still^="orienta"].panorama .shot:after{background:linear-gradient(transparent 38cqw,#111c2c 66cqw)}
+.case[data-still^="orienta"] .speechbox.rightTip:before{left:86%}
+@media (max-aspect-ratio:4/3){
+ .case[data-still^="orienta"].panorama .shot .drawing{top:9%}
+ .case[data-still^="orienta"].panorama .shot:after{background:linear-gradient(transparent calc(9% + 45cqw),#111c2c calc(9% + 66cqw))}
+ .case[data-still^="orienta"].panorama .linebox{margin-top:auto;margin-bottom:auto}
+ .case[data-still^="orienta"].panorama .slate{margin-bottom:38vw}
+}
+@media (min-aspect-ratio:19/10),(max-height:510px) and (orientation:landscape){
+ .case[data-still^="orienta"].panorama .shot .drawing{width:150cqh;left:0;translate:none}
+ .case[data-still^="orienta"].panorama .shot:after{background:linear-gradient(90deg,transparent 135cqh,#111c2c 150cqh)}
+ .case[data-still^="orienta"].panorama .linebox{align-self:flex-end;width:42%;margin-block:auto;gap:.45rem}
+ .case[data-still^="orienta"].panorama .speechbox{font-size:clamp(15px,1.35vw,25px)}
+ .case[data-still^="orienta"].panorama .speechbox:before{left:-.57em;top:31%;border-width:0 0 3px 3px}
+}
+@media(min-aspect-ratio:4/3) and (min-height:511px){
+ .case[data-still^="orienta"]:not([data-still="orienta2"]) .linebox{align-self:flex-end}
+ .case[data-still^="orienta"] .speechbox.rightTip:before{left:79%}
+}
