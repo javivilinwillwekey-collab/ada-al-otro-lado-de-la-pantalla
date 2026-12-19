@@ -2,7 +2,17 @@
 
 Programa ADA · Ciberconvivencia y Proigualdad · IES Santo Domingo, El Ejido · Edición 3.3
 
-Propuesta y dirección pedagógica del docente del programa ADA. Guion, diseño, edición y desarrollo con asistencia de Codex. Se ha trabajado a partir de la guía argumental facilitada, que recoge los módulos 5 y 6 del programa ADA y actividades del centro. El material original de referencia queda fuera de las distribuciones.
+## Autoría
+
+**Francisco Javier Montoro García** · Creación y dirección pedagógica del recurso.
+
+### Cómo citar este recurso
+
+Francisco Javier Montoro García (2026). Al otro lado de la pantalla. Programa ADA · IES Santo Domingo, El Ejido. https://javivilinwillwekey-collab.github.io/ada-al-otro-lado-de-la-pantalla/
+
+## Elaboración
+
+Guion, diseño, edición y desarrollo con asistencia de Codex. Se ha trabajado a partir de la guía argumental facilitada, que recoge los módulos 5 y 6 del programa ADA y actividades del centro. El material original de referencia queda fuera de las distribuciones.
 
 ## Noticias y límites de la ficción
 

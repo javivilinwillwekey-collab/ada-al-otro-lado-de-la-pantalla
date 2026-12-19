@@ -196,3 +196,9 @@ dialog::backdrop{background:#0b1528b8}
 .home .avisos:hover{color:#145c54}
 .home footer{gap:.65em;flex-wrap:wrap}
 @media(max-width:789px){.home .avisos{min-height:44px}}
+
+.firma{display:grid;gap:.22em;background:#fff0c7;border-left:5px solid #e6a608;border-radius:.45em;padding:.95em 1em}
+.firma small{font-weight:700;color:#644300}
+.firma strong{font-size:1.23em;letter-spacing:-.02em;line-height:1.15}
+.firma span{font-size:.92em}
+@media(max-width:720px){.home footer>span{width:100%}.home footer{row-gap:0}.home .avisos{font-size:.8rem}}

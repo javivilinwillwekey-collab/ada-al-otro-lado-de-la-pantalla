@@ -2,6 +2,8 @@
 
 Aventura gráfica del Programa ADA para trabajar ciberconvivencia y Proigualdad en 1.º y 2.º de ESO. IES Santo Domingo, El Ejido.
 
+Creación y dirección pedagógica de **Francisco Javier Montoro García**.
+
 **[Jugar en el navegador](https://javivilinwillwekey-collab.github.io/ada-al-otro-lado-de-la-pantalla/)** · **[Material para profesorado](https://javivilinwillwekey-collab.github.io/ada-al-otro-lado-de-la-pantalla/profesorado/)**
 
 ![Los protagonistas de las tres historias](art/cubiertas.webp)

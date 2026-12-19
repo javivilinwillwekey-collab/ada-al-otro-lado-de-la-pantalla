@@ -41,7 +41,7 @@ const help=()=>modal('Puedes parar cuando quieras',[
  'Si algo de esto te está pasando, puedes decir «Me ha pasado algo en internet y necesito que me escuches». Díselo en privado a una persona adulta de confianza. Si no te ayuda, busca a otra.',
  'No tienes que enseñar ni reenviar imágenes íntimas para pedir ayuda. Si hay chantaje, no pagues ni envíes nada más.',
  'En España, el 017 de INCIBE orienta sobre problemas en internet. Si hay peligro inmediato, llama al 112.',
- 'Los personajes son ficticios. Las noticias del cierre son reales. Solo se guarda el capítulo. Sin nota. Programa ADA · IES Santo Domingo. Guion y arte con asistencia de OpenAI.'])
+ 'Los personajes son ficticios. Las noticias del cierre son reales. Solo se guarda el capítulo. Sin nota.'])
 function exit(){
  if(!progreso.close()){modal('No se pudo confirmar el guardado',['Puedes seguir jugando y volver a intentarlo.'],[['Salir sin guardar',()=>{progreso.close(true);bye()}]]);return}
  bye()
@@ -63,6 +63,15 @@ function header(playing){
  },'btn only','full'));
  nav.append(button('Salir',()=>modal('¿Salir de la historia?',[idx>=0?'Al volver, podrás repetir este capítulo. Para cuidar tu privacidad, tus decisiones no se guardan.':'Al volver podrás retomar la historia.'],[['Guardar y salir',exit]]),'btn','quit'));
  head.append(nav);app.append(head)
+}
+function creditos(){
+ const firma=el('div','firma');
+ firma.append(el('small','','Creación y dirección pedagógica'),el('strong','',document.querySelector('meta[name=author]').content),el('span','','IES Santo Domingo · El Ejido, Almería'));
+ modal('Autoría y créditos',[firma,
+ 'Al otro lado de la pantalla es una aventura gráfica del Programa ADA para trabajar la convivencia digital y la igualdad en 1.º y 2.º de ESO.',
+ 'Las historias son ficticias. Los casos de prensa que se comentan al final son reales y se resumen con palabras propias.',
+ 'Guion, ilustraciones y desarrollo con asistencia de herramientas de OpenAI.'
+ ])
 }
 function avisos(){
  const details=historias.map(s=>{
@@ -89,7 +98,7 @@ function menu(){
    list.append(wrap)
  });
  app.append(list);
- const foot=el('footer');foot.append(el('span','','Ficción y casos reales · Puedes saltar escenas'),button('Avisos de contenido',avisos,'avisos','info'),el('b','',data.done===7?'Las tres historias terminadas':'Ciberconvivencia y Proigualdad'));app.append(foot);focusTitle()
+ const foot=el('footer');foot.append(el('span','',data.done===7?'Las tres historias terminadas':'Ficción y casos reales · Puedes saltar escenas'),button('Avisos de contenido',avisos,'avisos','info'),button('Autoría y créditos',creditos,'avisos','book'));app.append(foot);focusTitle()
 }
 
 function begin(i,n=0,reset=false){
